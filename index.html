@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عبداللطيف أحمد سالم باشول</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="constellationCanvas" aria-hidden="true"></canvas>
+
+    <div class="scroll-progress-wrap">
+        <div class="scroll-progress-bar" id="scrollProgress"></div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg sticky-top border-bottom shadow-sm bg-body" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary magnetic-btn" href="#about">
+                <i class="bi bi-person-badge ms-1"></i> عبداللطيف باشول
+            </a>
+            <button class="navbar-toggler magnetic-btn touchable-box" style="--touch-tint: rgba(13, 110, 253, 0.22);" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="القائمة">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto align-items-lg-center gap-2 pt-2 pt-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link nav-section-link magnetic-btn touchable-box is-active-nav" style="--touch-tint: rgba(13, 110, 253, 0.22);" href="#about">نبذة عني</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-section-link magnetic-btn touchable-box" style="--touch-tint: rgba(13, 110, 253, 0.22);" href="#courses">المقررات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-section-link magnetic-btn touchable-box" style="--touch-tint: rgba(13, 110, 253, 0.22);" href="#schedule">الجدول</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-section-link magnetic-btn touchable-box" style="--touch-tint: rgba(13, 110, 253, 0.22);" href="#contact">الإرسال</a>
+                    </li>
+                    <li class="nav-item mt-2 mt-lg-0 me-lg-2">
+                        <button id="themeToggle" class="btn btn-outline-primary btn-sm rounded-pill px-3 magnetic-btn touchable-box" style="--touch-tint: rgba(13, 110, 253, 0.2);" type="button">
+                            <i class="bi bi-moon-stars-fill ms-1" id="themeIcon"></i>
+                            <span id="themeText">الوضع الليلي</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="about" class="py-5 border-bottom position-relative overflow-hidden view-stage">
+        <div class="container py-3 position-relative">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <h1 class="display-6 fw-bold mb-3 typing-name-line">
+                        <span id="typedName">عبداللطيف أحمد سالم باشول</span><span class="cursor text-primary">|</span>
+                    </h1>
+
+                    <div class="card border-0 bg-body-tertiary shadow-sm p-3 mb-3 touchable-box tilt-card" style="--touch-tint: rgba(13, 110, 253, 0.16);">
+                        <div class="card-glare"></div>
+                        <h6 class="fw-bold text-primary mb-2">نبذة عني</h6>
+                        <p class="mb-0 small text-body-secondary lh-lg">
+                            أنا عبداللطيف أحمد سالم باشول من وادي دوعن أدرس في جامعة العرب بالمكلا تخصصي ذكاء اصطناعي مستوى الثالث.
+                        </p>
+                    </div>
+
+                    <div class="card border-0 bg-body-tertiary shadow-sm p-3 touchable-box tilt-card" style="--touch-tint: rgba(13, 110, 253, 0.16);">
+                        <div class="card-glare"></div>
+                        <h6 class="fw-bold text-primary mb-2">المهارات</h6>
+                        <p class="mb-2 small text-body-secondary lh-lg">
+                            العمل على مشاريع برمجية متعددة وتطوير واجهات المستخدم ونظم قواعد البيانات.
+                        </p>
+                        <p class="mb-0 small text-body-secondary lh-lg">
+                            ولدي خبرة انتاج المحتوى الرقمي والائتمتة الذكية في تعلم النماذج عبر لغة Python وتطوير الويب وهندسة الشبكات ومعالجة الصور الرقمية عبر MATLAB، التوسع في مجالات تعلم الآلة والرؤية الحاسوبية لبناء حلول تقنية تخدم المجتمع والتعلم العميق الشبكات العصبية CNN، مع العمل على Jupyter وVS Code وGitHub.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 text-center">
+                    <div class="showcase-wrapper position-relative mx-auto">
+                        <div class="profile-card d-flex flex-column justify-content-center align-items-center p-4 p-md-5 rounded-4 border bg-body-tertiary shadow glass-card float-slow touchable-box tilt-card" style="--touch-tint: rgba(13, 202, 240, 0.16);">
+                            <div class="card-glare"></div>
+                            <div class="avatar-stage mx-auto mb-3" title="اضغط لقلب الدائرة">
+                                <div class="avatar-orbit-frame"></div>
+                                <div class="flip-avatar" id="flipAvatar" role="button" tabindex="0" aria-label="قلب دائرة الصورة الشخصية">
+                                    <div class="flip-avatar-inner">
+                                        <div class="flip-face flip-front bg-primary text-white shadow">
+                                            <img src="dsa.jpg" alt="الصورة الأمامية لعبداللطيف باشول" class="avatar-img">
+                                        </div>
+                                        <div class="flip-face flip-back bg-dark text-white shadow">
+                                            <img src="tre.jpg" alt="الصورة الخلفية لعبداللطيف باشول" class="avatar-img">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button type="button" class="btn btn-sm btn-link text-decoration-none p-0 mb-2 magnetic-btn" id="flipAvatarBtn">
+                                <i class="bi bi-arrow-left-right ms-1"></i> قلب الدائرة
+                            </button>
+
+                            <h4 class="fw-bold mb-0 mt-1">عبداللطيف أحمد سالم باشول</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="courses" class="py-5 view-stage">
+        <div class="container">
+            <div class="view-entry-banner alert bg-body-tertiary border shadow-sm mb-4">
+                <strong class="d-block small text-primary mb-1">واجهات المقررات والمهارات</strong>
+                <p class="mb-0 small text-body-secondary view-intro-text">
+                    اختر أي مقرر أو مهارة لتدخل إلى واجهتها الملونة وتقرأ نبذة عن ما تعلمته فيها.
+                </p>
+            </div>
+
+            <div class="text-center mb-4 reveal-item">
+                <h2 class="fw-bold">واجهات المقررات والمهارات</h2>
+                <p class="text-body-secondary">كل عنصر له واجهة ولون وأيقونة مقاربة لتخصصه أو أداته</p>
+            </div>
+
+            <div class="d-flex flex-wrap justify-content-center gap-2 mb-4 reveal-item" id="courseTabs" dir="ltr">
+                <button type="button" class="btn btn-sm course-tab magnetic-btn touchable-box active" data-course="dl">Deep Learning</button>
+                <button type="button" class="btn btn-sm course-tab magnetic-btn touchable-box" data-course="ml">Machine Learning</button>
+                <button type="button" class="btn btn-sm course-tab magnetic-btn touchable-box" data-course="matlab">MATLAB</button>
+                <button type="button" class="btn btn-sm course-tab magnetic-btn touchable-box" data-course="db">Databases</button>
+                <button type="button" class="btn btn-sm course-tab magnetic-btn touchable-box" data-course="algo">Algorithms</button>
+                <button type="button" class="btn btn-sm course-tab magnetic-btn touchable-box" data-course="web">HTML, CSS &amp; JavaScript</button>
+                <button type="button" class="btn btn-sm course-tab magnetic-btn touchable-box" data-course="net">Computer Networks</button>
+                <button type="button" class="btn btn-sm course-tab magnetic-btn touchable-box" data-course="os">Operating Systems (OS)</button>
+                <button type="button" class="btn btn-sm course-tab magnetic-btn touchable-box" data-course="cmd">CMD</button>
+                <button type="button" class="btn btn-sm course-tab magnetic-btn touchable-box" data-course="jupyter">Jupyter (Python)</button>
+                <button type="button" class="btn btn-sm course-tab magnetic-btn touchable-box" data-course="vscode">VS Code</button>
+                <button type="button" class="btn btn-sm course-tab magnetic-btn touchable-box" data-course="github">GitHub</button>
+            </div>
+
+            <div class="card border-0 shadow course-stage course-theme-dl touchable-box tilt-card mb-3 reveal-item" id="activeCourseStage">
+                <div class="card-glare"></div>
+                <div class="card-body p-4 p-md-5">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center border-bottom pb-3 mb-4 gap-2">
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="course-stage-icon fs-2 course-heading"><i class="bi bi-bounding-box-circles" id="stageCourseIcon"></i></div>
+                            <div>
+                                <span class="badge course-badge mb-1" id="stageCourseBadge">واجهة المقرر</span>
+                                <h3 class="fw-bold mb-0 course-heading" id="stageCourseName" dir="ltr">Deep Learning</h3>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button type="button" class="btn btn-outline-secondary btn-sm magnetic-btn touchable-box" id="prevCourseBtn">السابق</button>
+                            <button type="button" class="btn btn-sm course-action-btn magnetic-btn touchable-box" id="nextCourseBtn">التالي</button>
+                        </div>
+                    </div>
+
+                    <h5 class="fw-bold course-heading mb-2">ماذا تعلمت هنا؟</h5>
+                    <p class="text-body-secondary lh-lg mb-4" id="stageCourseSummary"></p>
+
+                    <div class="bg-body border rounded-3 p-3">
+                        <strong class="d-block small text-body-secondary mb-2">أبرز ما تعلمته وطبقته:</strong>
+                        <ul class="mb-0 small text-body-secondary" id="stageCoursePoints"></ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="schedule" class="py-5 bg-body-tertiary border-top border-bottom view-stage">
+        <div class="container">
+            <div class="reveal-item mb-4">
+                <h2 class="fw-bold academic-title pe-3 mb-2">المؤهلات والخلفية الأكاديمية</h2>
+                <p class="text-body-secondary mb-0">جدول يوضح مساري التعليمي والمراحل الأكاديمية التي أعمل عليها:</p>
+            </div>
+
+            <div class="card border-0 shadow-sm overflow-hidden touchable-box reveal-item" style="--touch-tint: rgba(13, 138, 122, 0.16);">
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle mb-0 academic-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">المرحلة الدراسية</th>
+                                <th scope="col">التخصص / المجال</th>
+                                <th scope="col">المؤسسة التعليمية</th>
+                                <th scope="col">السنة / المستوى</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="fw-bold">البكالوريوس</td>
+                                <td>الذكاء الاصطناعي (AI)</td>
+                                <td>جامعة العرب</td>
+                                <td>المستوى الثالث</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold">الثانوية العامة</td>
+                                <td>القسم العلمي</td>
+                                <td>وادي دوعن، حضرموت</td>
+                                <td>ممتاز</td>
+                            </tr>
+                            <tr class="table-highlight-row">
+                                <td class="fw-bold">دورات وتطبيقات</td>
+                                <td>تعلم الآلة، CNN، MATLAB، الويب، Jupyter، VS Code، وGitHub</td>
+                                <td>تطبيقات عملية وذاتية</td>
+                                <td>مستمر</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5 beige-contact-section view-stage">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-7 reveal-item">
+                    <div class="text-center mb-4">
+                        <h2 class="fw-bold">الإرسال والتواصل</h2>
+                        <p class="text-body-secondary mb-0">اكتب البريد الإلكتروني والرسالة لإرسالها من نفس الصفحة</p>
+                    </div>
+
+                    <div class="card border-0 shadow-sm p-4 bg-body touchable-box tilt-card" style="--touch-tint: rgba(217, 119, 6, 0.16);">
+                        <div class="card-glare"></div>
+                        <form id="contactForm" novalidate>
+                            <div class="mb-3">
+                                <label for="fullName" class="form-label fw-semibold">الاسم الكامل</label>
+                                <input type="text" class="form-control" id="fullName" placeholder="اكتب اسمك الكامل">
+                                <div class="invalid-feedback">يرجى إدخال 3 أحرف على الأقل.</div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="emailAddress" class="form-label fw-semibold">البريد الإلكتروني</label>
+                                <input type="email" class="form-control" id="emailAddress" placeholder="name@example.com">
+                                <div class="invalid-feedback">يرجى إدخال بريد إلكتروني صحيح.</div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="subject" class="form-label fw-semibold">الموضوع</label>
+                                <select class="form-select" id="subject">
+                                    <option value="">اختر موضوع الرسالة...</option>
+                                    <option value="مشاريع برمجية">مشاريع برمجية</option>
+                                    <option value="استفسار أكاديمي">استفسار أكاديمي</option>
+                                    <option value="تواصل عام">تواصل عام</option>
+                                </select>
+                                <div class="invalid-feedback">يرجى اختيار موضوع الرسالة.</div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="message" class="form-label fw-semibold">الرسالة</label>
+                                <textarea class="form-control" id="message" rows="4" placeholder="اكتب رسالتك هنا (15 حرفاً على الأقل)..."></textarea>
+                                <div class="d-flex justify-content-between mt-1">
+                                    <div class="invalid-feedback d-block" id="messageError"></div>
+                                    <small class="text-body-secondary me-auto"><span id="charCount">0</span> / 15 حرف كحد أدنى</small>
+                                </div>
+                            </div>
+
+                            <button type="submit" id="submitBtn" class="btn btn-primary w-100 py-2 fw-semibold magnetic-btn touchable-box" style="--touch-tint: rgba(255, 255, 255, 0.25);">
+                                <i class="bi bi-send ms-1"></i> إرسال
+                            </button>
+                            <div id="formStatus" class="alert mt-3 mb-0 d-none" role="alert"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <button type="button" id="scrollTopRing" class="scroll-ring-btn magnetic-btn" aria-label="العودة إلى الأعلى" title="العودة إلى الأعلى">
+        <svg class="progress-ring" width="52" height="52">
+            <circle class="progress-ring-bg" cx="26" cy="26" r="21" />
+            <circle class="progress-ring-bar" id="ringBar" cx="26" cy="26" r="21" />
+        </svg>
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
